@@ -16,6 +16,7 @@ I'm new to the region of legged locomotion, and this awesome list is mainly used
 - [Awesome-Implicit-NeRF-Robotics](https://github.com/zubair-irshad/Awesome-Implicit-NeRF-Robotics)
 - [Legged-Robots](https://github.com/singhaman1750/Legged-Robots)
 - [Awesome Robot Descriptions](https://github.com/robot-descriptions/awesome-robot-descriptions)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - Bilingual robotics resource guide covering hardware, software, models, datasets, and benchmarks.
 
 ## Robot models
 
